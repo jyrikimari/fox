@@ -3215,6 +3215,8 @@ case $ac_cv_FC_check_output_eol in
     echo "#define FC_EOR_LF 1" >> confdefs.h;;
 esac
 
+echo "#define SUPPRESS_WARNINGS 1" >> confdefs.h
+
 { $as_echo "$as_me:${as_lineno-$LINENO}: checking for ASSOCIATED in restricted expression bug" >&5
 $as_echo_n "checking for ASSOCIATED in restricted expression bug... " >&6; }
 ac_ext=${ac_fc_srcext-f}
